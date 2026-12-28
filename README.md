@@ -27,7 +27,7 @@ Data analytics, ML & full-stack development
 
 <table align="center">
   <tr><td align="center"><b><a href="https://coffee-database.vercel.app/">Coffee Database</a></b><br><sub>Database for tracking and ranking coffee beans.</sub></td></tr>
-  <tr><td align="center"><b><a href="https://lk-movie-rankings.vercel.app/">Movie Rankings</a></b><br><sub>Personalized movie rankings, created using Liam Kaley's algorithm.</sub></td></tr>
+  <tr><td align="center"><b><a href="https://lk-movie-rankings.vercel.app/">Top Billing</a></b><br><sub>Personalized movie rankings, created using Liam Kaley's algorithm.</sub></td></tr>
   <tr><td align="center"><b><a href="https://info-agg-website.vercel.app/">Info Aggregator</a>&nbsp;<a href="https://github.com/iainmuir6/info-agg-website"><img src="assets/github.svg" width="14" height="14" align="absmiddle" alt="GitHub repository"></a></b><br><sub>Daily automated report aggregating sports, world news, financial markets, and more.</sub></td></tr>
   <tr><td align="center"><b><a href="https://street-easy-wrapper.vercel.app/">NYC Apt Search</a></b><br><sub>Personal search/ranking tool for NYC apartments, pulling listing data from Street Easy.</sub></td></tr>
   <tr><td align="center"><b><a href="https://fantasy-football-research.vercel.app/">FFB Hub</a></b><br><sub>League-specific fantasy football analysis, rankings, projections, and matchup breakdowns.</sub></td></tr>
